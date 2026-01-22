@@ -1,0 +1,4 @@
+table_name,reason,count
+sales,duplicate,292464
+customers,invalid_email,17420
+customers,duplicate,9919
