@@ -134,6 +134,8 @@ services:
       AIRFLOW__SMTP__SMTP_SSL: "False"
       # Timezone
       AIRFLOW__CORE__DEFAULT_TIMEZONE: "Asia/Kolkata"
+      # Slack Configuration
+      SLACK_WEBHOOK_URL: "${SLACK_WEBHOOK_URL}"
       _PIP_ADDITIONAL_REQUIREMENTS: "openpyxl pandas sqlalchemy psycopg2-binary pyyaml"
       AIRFLOW_UID: "${AIRFLOW_UID}"
       PYTHONUNBUFFERED: "1"
@@ -183,6 +185,7 @@ services:
       _PIP_ADDITIONAL_REQUIREMENTS: "openpyxl pandas sqlalchemy psycopg2-binary pyyaml"
       AIRFLOW_UID: "${AIRFLOW_UID}"
       PYTHONUNBUFFERED: "1"
+      SLACK_WEBHOOK_URL: "${SLACK_WEBHOOK_URL}"
     volumes:
       - ../dags:/opt/airflow/dags
       - ../logs:/opt/airflow/logs

@@ -1,55 +1,55 @@
 {
-  "orchestrator_run_id": "manual__2026-01-22T15:48:45.516841+00:00",
-  "execution_date": "2026-01-22 15:48:45.516841+00:00",
-  "total_duration_seconds": 73.775531,
+  "orchestrator_run_id": "manual__2026-01-31T04:31:53.376660+00:00",
+  "execution_date": "2026-01-31 04:31:53.376660+00:00",
+  "total_duration_seconds": 199.492165,
   "stages": [
     {
       "stage": "Stage1_Independent",
-      "duration_seconds": 25.680201,
-      "duration_formatted": "25.68s"
+      "duration_seconds": 39.596475,
+      "duration_formatted": "39.60s"
     },
     {
       "stage": "Stage2_Sales",
-      "duration_seconds": 30.170456,
-      "duration_formatted": "30.17s"
+      "duration_seconds": 120.749245,
+      "duration_formatted": "120.75s"
     },
     {
       "stage": "Stage3_Reports",
-      "duration_seconds": 17.924874,
-      "duration_formatted": "17.92s"
+      "duration_seconds": 39.146445,
+      "duration_formatted": "39.15s"
     }
   ],
   "dag_statuses": [
     {
       "dag_id": "etl_customers",
       "status": "SUCCESS",
-      "last_execution": "2026-01-22T15:49:58.851896+00:00"
+      "last_execution": "2026-01-31T04:32:02.417857+00:00"
     },
     {
       "dag_id": "etl_products",
       "status": "SUCCESS",
-      "last_execution": "2026-01-22T15:49:56.256294+00:00"
+      "last_execution": "2026-01-31T04:32:02.408269+00:00"
     },
     {
       "dag_id": "etl_stores",
       "status": "SUCCESS",
-      "last_execution": "2026-01-22T15:49:56.268204+00:00"
+      "last_execution": "2026-01-31T04:32:02.415638+00:00"
     },
     {
       "dag_id": "etl_exchange_rates",
       "status": "SUCCESS",
-      "last_execution": "2026-01-22T15:49:56.250085+00:00"
+      "last_execution": "2026-01-31T04:32:02.460188+00:00"
     },
     {
       "dag_id": "etl_sales",
       "status": "SUCCESS",
-      "last_execution": "2026-01-22T15:50:08.377244+00:00"
+      "last_execution": "2026-01-31T04:32:42.974832+00:00"
     },
     {
       "dag_id": "etl_reports",
       "status": "SUCCESS",
-      "last_execution": "2026-01-22T15:50:53.892314+00:00"
+      "last_execution": "2026-01-31T04:34:44.344753+00:00"
     }
   ],
-  "generated_at": "2026-01-22T15:51:11.862898"
+  "generated_at": "2026-01-31T04:34:52.977236"
 }

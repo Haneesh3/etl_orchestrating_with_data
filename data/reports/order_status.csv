@@ -1,5 +1,4 @@
 delivery_status,Order_Count,Total_Value_USD,Customers_Affected,Pct_Of_Total_Orders
 Delivered,22387,20057781.48,11117,85.04
-In Transit,1815,1691247.37,1698,6.89
-Lost,2079,1934581.27,1930,7.9
-Shipped,45,22793.13,45,0.17
+In Transit,1808,1670100.09,1696,6.87
+Lost,2131,1978521.68,1974,8.09

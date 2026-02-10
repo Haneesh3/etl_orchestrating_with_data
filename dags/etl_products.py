@@ -135,7 +135,7 @@ with DAG(
     dag_id='etl_products',
     default_args={
         **DEFAULT_ARGS,
-        'on_failure_callback': send_failure_email,
+        'on_failure_callback': [send_failure_email, send_failure_slack],
     },
     description='ETL Pipeline for Products table',
     start_date=START_DATE,

@@ -34,7 +34,7 @@ import json
 ALERT_EMAIL = os.environ.get('SMTP_USER', 'sidiot6969@gmail.com')
 
 # Slack webhook for notifications
-SLACK_WEBHOOK_URL = os.environ.get('SLACK_WEBHOOK_URL', 'your-slack-webhook-url-here')
+SLACK_WEBHOOK_URL = os.environ.get('SLACK_WEBHOOK_URL', 'https://hooks.slack.com/services/YOUR/SLACK/WEBHOOK/URL')
 
 # ========================================
 # Team 1 - T0032: Error Recovery Workflow

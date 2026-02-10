@@ -38,6 +38,21 @@ This project implements a comprehensive ETL pipeline for processing e-commerce d
 
 ### Sprint Coverage (8 Sprints Completed)
 
+### Agile Documentation (8 Sprints)
+
+- Sprint 1: Environment Setup & Pipeline Design (T0001-T0007)
+- Sprint 2: Data Quality & Cleaning (T0008-T0012)
+- Sprint 3: Advanced Transformations (T0013-T0017)
+- Sprint 4: Database Loading Strategies (T0018-T0022)
+- Sprint 5: DAG Orchestration (T0023-T0027)
+- Sprint 6: Combined E-T-L Pipelines (T0028-T0032)
+- Sprint 7: REST API & Monitoring (T0033-T0037)
+- Sprint 8: Docker Deployment (T0038-T0042)
+- Details: See PROJECT_TRACKER.md and TEAM1_TASK_TRACKER.md
+
+
+
+- ? **Sprint 1**: Environment Setup & Pipeline Design
 - ✅ **Sprint 2**: Data Quality & Cleaning
 - ✅ **Sprint 3**: Advanced Transformations
 - ✅ **Sprint 4**: Database Loading Strategies
@@ -701,5 +716,8 @@ airflow / airflow
 
 ---
 
-**Last Updated**: January 19, 2026  
+**Last Updated**: January 19, 2026
 
+## License
+
+This project is licensed under the MIT License. See `LICENSE`.
